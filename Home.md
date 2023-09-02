@@ -11,11 +11,10 @@ MIDIメッセージと中間コマンドの対応はUIで設定する
 * Lua plugin  
 ローカルソケットで中間コマンドを待機する。受信したらコマンドを解析してLightroom Classic APIを使用して現像処理を行う。
 ## 中間コマンド
-コマンドの内容は[original wiki](https://github.com/rsjaffe/MIDI2LR/wiki/)を参照  
+コマンドの内容は[Commands(Expanded in this fork)](https://github.com/remov-b4-flight/MIDI2LR/wiki/Commands(expanded-in-this-fork))を参照  
 Application は中間コマンドとして ABBREV として表記されている文字列をLua pluginに送っている。  
 形式はASCII文字列 パラメータが必要な中間コマンドはASCII形式で表現してスペースで区切って渡す。    
 ## コマンドを追加する  
 Lightroom APIの新機能が追加された場合、Lua plugin にコマンドを追加する事で機能を追加できる。  
 'Client.lua'に処理内容を、'Database.lua'にコマンドの登録内容を書く。  
-追加したコマンドはMIDI2LRプラグイン設定の「コマンドシーケンス」に設定してで呼び出す事ができる。  
-この方法で処理できるコマンド・処理内容なら Application を変更する必要はない。
+アプリケーションを再起動すると、追加コマンドが使用可能になる。
