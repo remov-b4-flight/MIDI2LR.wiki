@@ -17,5 +17,5 @@ Application は中間コマンドとして ABBREV として表記されている
 ## コマンドを追加する  
 Lightroom APIの新機能が追加された場合、Lua plugin にコマンドを追加する事で機能を追加できる。  
 'Client.lua'に処理内容を、'Database.lua'にコマンドの登録内容を書く。  
-MenuTrans.xmlファイルを削除した後  
-アプリケーションを再起動すると、追加コマンドが使用可能になる。
+’MenuTrans.xml’ファイルを削除した後、Lr Classicを再起動すると、  
+'Database.lua' が’MenuTrans.xml’を再作成して、追加コマンドが使用可能になる。
